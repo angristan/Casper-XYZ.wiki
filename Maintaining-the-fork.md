@@ -4,7 +4,7 @@ cd Casper-XYZ
 git remote add upstream https://github.com/TryGhost/Casper.git
 git fetch upstream
 git merge upstream/master
-# Resolve conflicts
+# Resolve conflicts (accept incoming changes)
 yarn install
 yarn zip
 git add -A
